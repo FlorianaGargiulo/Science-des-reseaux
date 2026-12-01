@@ -1,5 +1,5 @@
 ---
-title: "Chapitre 1 — Introduction aux réseaux"
+title: "Chapitre 1 — Introduction to networks"
 ordre: 1
 ---
 
